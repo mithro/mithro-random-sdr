@@ -1,0 +1,13 @@
+# Editor swap/backup files
+*.swp
+*.swo
+*~
+
+# Claude Code local settings
+.claude/
+
+# Playwright MCP screenshots
+.playwright-mcp/
+
+# Temporary deployment files
+.tmp-deploy/
