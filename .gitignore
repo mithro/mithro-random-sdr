@@ -11,3 +11,6 @@
 
 # Temporary deployment files
 .tmp-deploy/
+
+# Temporary images/downloads
+.tmp-image/
